@@ -1,0 +1,32 @@
+{
+  "id": "org.minhatv.stremio",
+  "version": "1.0.0",
+  "name": "Minha TV",
+  "description": "Addon IPTV simplificado com categorias principais",
+  "logo": "https://static.vecteezy.com/ti/vetor-gratis/t1/7688855-tv-logo-gratis-vetor.jpg",
+  "resources": ["catalog"],
+  "types": ["tv"],
+  "catalogs": [
+    {
+      "type": "tv",
+      "id": "minhatv_channels",
+      "name": "Minha TV",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Canais | Variedades",
+            "Canais | Discovery",
+            "Canais | Documentários",
+            "Canais | Filmes & Series",
+            "Canais | Infantil",
+            "Canais | Telecine",
+            "Canais | Notícias",
+            "Canais | HBO"
+          ],
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}
